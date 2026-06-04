@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="shippingAddress" class="org.example.Address">
+        <constructor-arg index="0" type="java.lang.String" value="HAL colony"/>
+        <constructor-arg index="1" type="java.lang.String" value="HYD"/>
+
+    </bean>
+	<bean id="customer1" class="org.example.Customer">
+        <constructor-arg index="0" type="int" value="1"/>
+        <constructor-arg index="1" type="java.lang.String" value="customer1"/>
+        <constructor-arg index="2" type="java.lang.String" value="customer@gmail.com"/>
+        <constructor-arg index="3" type="org.example.Address" ref="shippingAddress"/>
+ </bean>
+
+<!--        <constructor-arg><value>1</value></constructor-arg>-->
+<!--        <constructor-arg><value>customer1</value></constructor-arg>-->
+<!--        <constructor-arg><value>customer1@gmail.com</value></constructor-arg>-->
+<!--        <constructor-arg> ref="shippingAddress"/>-->
+
+
+</beans>
+
